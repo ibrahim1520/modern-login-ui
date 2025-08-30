@@ -1,0 +1,96 @@
+/* Reset some default styles for better consistency */
+body,
+h1,
+h2,
+h3,
+p,
+ul,
+li {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Header Styles */
+.dashboard-header {
+  background-color: #007bff;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-header h1 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.dashboard-header nav ul {
+  list-style: none;
+}
+
+.dashboard-header nav ul li {
+  display: inline;
+  margin-right: 20px;
+}
+
+.dashboard-header nav ul li:last-child {
+  margin-right: 0;
+}
+
+.dashboard-header a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Main Content Styles */
+.dashboard-content {
+  padding: 20px;
+}
+
+/* Footer Styles */
+.dashboard-footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.dashboard-footer p {
+  margin: 0;
+}
+
+/* Existing styles for header, footer, and main content */
+
+/* Image Slider Styles */
+.image-slider {
+  overflow: hidden;
+  background-color: #f0f0f0;
+  padding: 20px 0;
+  position: relative;
+}
+
+.slider {
+  display: flex;
+  animation: scrollImages 30s linear infinite; /* Adjust duration as needed */
+}
+
+.slider img {
+  max-width: 50%;
+  height: auto;
+  margin-right: 20px; /* Adjust spacing between images */
+}
+
+@keyframes scrollImages {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
